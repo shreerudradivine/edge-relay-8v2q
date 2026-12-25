@@ -1,0 +1,1 @@
+{"id":"ec1G-0366592","n":8,"first":"35.159.56.202","last":"35.159.56.209","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798169000373,"certList":[{"ip":"35.159.56.202","ok":true,"ms":325,"nbytes":1348,"hs":"2,11","alert":null,"certs":[{"len":884,"fp":"c2581792dab2ad7cc91571e57e80b13983506d5df088f2ed0e4bf05782dc43b0","bitfi":false,"amazon":false}]}],"aliveList":[]}

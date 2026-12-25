@@ -1,0 +1,1 @@
+{"id":"ec1G-0025856","n":8,"first":"3.66.152.236","last":"3.66.152.243","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798168875010,"certList":[{"ip":"3.66.152.236","ok":true,"ms":329,"nbytes":1983,"hs":"2,11","alert":null,"certs":[{"len":1263,"fp":"07637f1235efae95de0f96e7e20354ff7943456cb66ec306f00f000c2268a4a5","bitfi":false,"amazon":false}]}],"aliveList":[]}

@@ -1,0 +1,1 @@
+{"id":"ec1G-0317184","n":8,"first":"18.197.60.202","last":"18.197.60.209","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798169206679,"certList":[{"ip":"18.197.60.203","ok":true,"ms":301,"nbytes":1157,"hs":"2,11","alert":null,"certs":[{"len":720,"fp":"db05a98b285ebb8626e670f287b8abbb6f26eb9912a38e6e73e147e237329bed","bitfi":false,"amazon":false}]}],"aliveList":[]}

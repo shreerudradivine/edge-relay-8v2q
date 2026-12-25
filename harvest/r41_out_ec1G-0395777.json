@@ -1,0 +1,1 @@
+{"id":"ec1G-0395777","n":8,"first":"52.29.128.210","last":"52.29.128.217","responded":1,"to":6,"err":1,"elapsed":1200,"ts":1798168909259,"certList":[{"ip":"52.29.128.216","ok":true,"ms":478,"nbytes":0,"hs":"","alert":null,"certs":[]}],"aliveList":[{"ip":"52.29.128.212","ms":167,"err":"Stream was cancelled."},{"ip":"52.29.128.216","ms":478,"nbytes":0,"hs":"","alert":null}]}

@@ -1,0 +1,1 @@
+{"id":"ec1G-0027392","n":8,"first":"3.66.200.236","last":"3.66.200.243","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798168924089,"certList":[{"ip":"3.66.200.237","ok":true,"ms":264,"nbytes":0,"hs":"","alert":null,"certs":[]}],"aliveList":[{"ip":"3.66.200.237","ms":264,"nbytes":0,"hs":"","alert":null}]}

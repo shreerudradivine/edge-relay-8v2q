@@ -1,0 +1,1 @@
+{"id":"ec1G-0378981","n":8,"first":"51.102.115.242","last":"51.102.115.249","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798168912993,"certList":[{"ip":"51.102.115.247","ok":true,"ms":1060,"nbytes":679,"hs":"2,11","alert":null,"certs":[{"len":433,"fp":"d1525465ebe729f14af0db64978bd19e951b13984267df04adf8d17b6c19b4e6","bitfi":true,"amazon":false}]}],"aliveList":[]}

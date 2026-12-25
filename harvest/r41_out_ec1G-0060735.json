@@ -1,0 +1,1 @@
+{"id":"ec1G-0060735","n":8,"first":"3.70.218.228","last":"3.70.218.235","responded":0,"to":5,"err":3,"elapsed":1200,"ts":1798168919809,"certList":[],"aliveList":[{"ip":"3.70.218.228","ms":151,"err":"Stream was cancelled."},{"ip":"3.70.218.229","ms":162,"err":"Stream was cancelled."},{"ip":"3.70.218.233","ms":159,"err":"Stream was cancelled."}]}
