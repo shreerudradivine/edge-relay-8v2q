@@ -17,6 +17,8 @@ on:
         default: '1200'
       sample:
         default: '1024'
+      noerr:
+        default: '1'
 jobs:
   push:
     runs-on: ubuntu-latest
@@ -37,7 +39,8 @@ jobs:
           CONNS: ${{ inputs.conns }}
           TIMEOUT: ${{ inputs.timeout }}
           SAMPLE: ${{ inputs.sample }}
+          NOERR: ${{ inputs.noerr }}
         run: |
           S=${SHARD%%:*}; C=${SHARD##*:}
           echo "shard start=$S count=$C region=$REGION sample=$SAMPLE"
-          python3 push.py --region "$REGION" --accounts gh_accounts.json --tag "$TAG" --start "$S" --limit "$C" --threads "$THREADS" --conns "$CONNS" --timeout "$TIMEOUT" --sample "$SAMPLE" --onlyhit 1
+          python3 push.py --region "$REGION" --accounts gh_accounts.json --tag "$TAG" --start "$S" --limit "$C" --threads "$THREADS" --conns "$CONNS" --timeout "$TIMEOUT" --sample "$SAMPLE" --onlyhit 1 --noerr "$NOERR"
