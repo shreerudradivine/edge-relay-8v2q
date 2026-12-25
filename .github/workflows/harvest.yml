@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: save
         env:
-          RR_TOK: "$RRTOK"
+          RR_TOK: "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3OTgxMjE5MjIsImV4cCI6MTgyOTY1NzkyMiwic3ViZG9tYWluIjoiM25ia3lkeW4ifQ.wqf7HQlwBFFJN2q0AmGmXGgJ0faGYOgHkU_KC4iNKHA"
         run: python3 harvest.py save
       - name: commit
         run: |
@@ -28,5 +28,5 @@ jobs:
           git push || (git pull --rebase && git push)
       - name: delete
         env:
-          RR_TOK: "$RRTOK"
+          RR_TOK: "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3OTgxMjE5MjIsImV4cCI6MTgyOTY1NzkyMiwic3ViZG9tYWluIjoiM25ia3lkeW4ifQ.wqf7HQlwBFFJN2q0AmGmXGgJ0faGYOgHkU_KC4iNKHA"
         run: python3 harvest.py delete
