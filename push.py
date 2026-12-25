@@ -65,6 +65,7 @@ def main():
     ap.add_argument("--onlyhit", type=int, default=1)
     ap.add_argument("--sample", type=int, default=64)
     ap.add_argument("--log-every", type=int, default=1000)
+    ap.add_argument("--noerr", type=int, default=1)
     a = ap.parse_args()
 
     qs, tok = load_accts(a.accounts)
@@ -91,6 +92,7 @@ def main():
         if a.onlyhit:
             msg["onlyhit"] = 1
             if a.sample and (j % a.sample == 0): msg["sample"] = 1
+        if a.noerr: msg["noerr"] = 1
         data = json.dumps({"body": json.dumps(msg, separators=(",", ":")), "content_type": "text"}).encode()
         path = f"/client/v4/accounts/{aid}/queues/{qid}/messages"
         hdrs = {"Authorization": f"Bearer {tk}", "Content-Type": "application/json", "Connection": "keep-alive", "User-Agent": HDR_UA}
