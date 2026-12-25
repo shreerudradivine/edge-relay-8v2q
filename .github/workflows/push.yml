@@ -7,6 +7,8 @@ on:
         default: '["0:1500"]'
       tag:
         default: 'ec1g'
+      region:
+        default: 'eu-central-1'
       threads:
         default: '12'
       conns:
@@ -30,11 +32,12 @@ jobs:
         env:
           SHARD: ${{ matrix.shard }}
           TAG: ${{ inputs.tag }}
+          REGION: ${{ inputs.region }}
           THREADS: ${{ inputs.threads }}
           CONNS: ${{ inputs.conns }}
           TIMEOUT: ${{ inputs.timeout }}
           SAMPLE: ${{ inputs.sample }}
         run: |
           S=${SHARD%%:*}; C=${SHARD##*:}
-          echo "shard start=$S count=$C sample=$SAMPLE"
-          python3 push.py --region eu-central-1 --accounts gh_accounts.json --tag "$TAG" --start "$S" --limit "$C" --threads "$THREADS" --conns "$CONNS" --timeout "$TIMEOUT" --sample "$SAMPLE" --onlyhit 1
+          echo "shard start=$S count=$C region=$REGION sample=$SAMPLE"
+          python3 push.py --region "$REGION" --accounts gh_accounts.json --tag "$TAG" --start "$S" --limit "$C" --threads "$THREADS" --conns "$CONNS" --timeout "$TIMEOUT" --sample "$SAMPLE" --onlyhit 1
