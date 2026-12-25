@@ -1,0 +1,1 @@
+{"id":"ec1H-0222720","n":8,"first":"18.153.186.10","last":"18.153.186.17","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798171463768,"certList":[{"ip":"18.153.186.13","ok":true,"ms":297,"nbytes":1548,"hs":"2,11","alert":null,"certs":[{"len":1024,"fp":"6984cab078c73315884fcdc603984879ea95b2c50bbc8c10d52af99306cf5d26","bitfi":false,"amazon":false}]}],"aliveList":[]}

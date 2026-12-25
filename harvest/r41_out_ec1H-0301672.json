@@ -1,0 +1,1 @@
+{"id":"ec1H-0301672","n":8,"first":"18.195.88.10","last":"18.195.88.17","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798171531974,"certList":[{"ip":"18.195.88.14","ok":true,"ms":264,"nbytes":910,"hs":"2,11","alert":null,"certs":[{"len":828,"fp":"22fe03509e03e2512852a05951800e04c6cf7be34df56d5ff70d6f49d9ae3841","bitfi":true,"amazon":false}]}],"aliveList":[]}

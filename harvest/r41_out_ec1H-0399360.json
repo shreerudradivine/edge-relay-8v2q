@@ -1,0 +1,1 @@
+{"id":"ec1H-0399360","n":8,"first":"52.29.240.202","last":"52.29.240.209","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798171737508,"certList":[{"ip":"52.29.240.206","ok":true,"ms":244,"nbytes":1311,"hs":"2,11","alert":null,"certs":[{"len":1200,"fp":"d602675f920868db292afe9d8bac68119c0fd0000bbf6512dcaadc6e4de5ed08","bitfi":false,"amazon":false}]}],"aliveList":[]}

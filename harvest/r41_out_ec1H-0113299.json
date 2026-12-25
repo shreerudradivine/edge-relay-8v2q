@@ -1,0 +1,1 @@
+{"id":"ec1H-0113299","n":8,"first":"3.77.69.132","last":"3.77.69.139","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798171504978,"certList":[{"ip":"3.77.69.136","ok":true,"ms":310,"nbytes":1315,"hs":"2,11","alert":null,"certs":[{"len":885,"fp":"600d5dfa889d4ec0c1ac46f4635b197ec309a50d94a69949b3eb4e0a1be86a1a","bitfi":true,"amazon":false}]}],"aliveList":[]}

@@ -1,0 +1,1 @@
+{"id":"ec1H-0433118","n":8,"first":"54.93.227.194","last":"54.93.227.201","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798171425248,"certList":[{"ip":"54.93.227.196","ok":true,"ms":304,"nbytes":849,"hs":"2,11","alert":null,"certs":[{"len":767,"fp":"d998890c91966ebdc3f1594e426274ba830fdbbf796d5c10fd72ec2ebe5756de","bitfi":true,"amazon":false}]}],"aliveList":[]}

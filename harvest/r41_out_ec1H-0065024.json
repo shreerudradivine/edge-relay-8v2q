@@ -1,0 +1,1 @@
+{"id":"ec1H-0065024","n":8,"first":"3.71.96.236","last":"3.71.96.243","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798171663434,"certList":[{"ip":"3.71.96.239","ok":true,"ms":250,"nbytes":1291,"hs":"2,11","alert":null,"certs":[{"len":865,"fp":"574dde4dee9011cbc17eb1b6bee765a8b35dde211e819653d48bf37ea96a6462","bitfi":false,"amazon":false}]}],"aliveList":[]}
