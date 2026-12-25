@@ -1,0 +1,40 @@
+name: push
+on:
+  workflow_dispatch:
+    inputs:
+      shards_json:
+        description: 'JSON array of "start:count" shard specs'
+        default: '["0:1500"]'
+      tag:
+        default: 'ec1g'
+      threads:
+        default: '12'
+      conns:
+        default: '8'
+      timeout:
+        default: '1200'
+      sample:
+        default: '1024'
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 16
+      matrix:
+        shard: ${{ fromJSON(inputs.shards_json) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: push
+        env:
+          SHARD: ${{ matrix.shard }}
+          TAG: ${{ inputs.tag }}
+          THREADS: ${{ inputs.threads }}
+          CONNS: ${{ inputs.conns }}
+          TIMEOUT: ${{ inputs.timeout }}
+          SAMPLE: ${{ inputs.sample }}
+        run: |
+          S=${SHARD%%:*}; C=${SHARD##*:}
+          echo "shard start=$S count=$C sample=$SAMPLE"
+          python3 push.py --region eu-central-1 --accounts gh_accounts.json --tag "$TAG" --start "$S" --limit "$C" --threads "$THREADS" --conns "$CONNS" --timeout "$TIMEOUT" --sample "$SAMPLE" --onlyhit 1
