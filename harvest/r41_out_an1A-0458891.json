@@ -1,0 +1,1 @@
+{"id":"an1A-0458891","n":8,"first":"54.92.77.194","last":"54.92.77.201","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172794457,"certList":[{"ip":"54.92.77.194","ok":true,"ms":223,"nbytes":1460,"hs":"2,11","alert":null,"certs":[{"len":1000,"fp":"e566973d09b64d0b62aac16ffd50830a3aeee246cbdc42fb64f98b411a27dec2","bitfi":true,"amazon":false}]}],"aliveList":[]}

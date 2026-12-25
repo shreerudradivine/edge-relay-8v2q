@@ -1,0 +1,1 @@
+{"id":"an1A-0204025","n":8,"first":"18.176.183.180","last":"18.176.183.187","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172889242,"certList":[{"ip":"18.176.183.182","ok":true,"ms":222,"nbytes":1459,"hs":"2,11","alert":null,"certs":[{"len":999,"fp":"e83f759500c1f54f24027489dd362a961d70dd760d990b6ddef12b5de7de018c","bitfi":true,"amazon":false}]}],"aliveList":[]}

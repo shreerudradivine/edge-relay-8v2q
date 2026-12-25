@@ -1,0 +1,1 @@
+{"id":"an1A-0570302","n":8,"first":"175.41.230.193","last":"175.41.230.200","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798173006191,"certList":[{"ip":"175.41.230.198","ok":true,"ms":279,"nbytes":1460,"hs":"2,11","alert":null,"certs":[{"len":1000,"fp":"3e3f8ed69a0e3ebd898a705d7df2eee3aee9f618313d21f0305b7d11a1f1bc99","bitfi":true,"amazon":false}]}],"aliveList":[]}

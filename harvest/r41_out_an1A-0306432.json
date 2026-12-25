@@ -1,0 +1,1 @@
+{"id":"an1A-0306432","n":8,"first":"35.76.39.236","last":"35.76.39.243","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798173213483,"certList":[{"ip":"35.76.39.236","ok":true,"ms":217,"nbytes":2105,"hs":"2,11","alert":null,"certs":[{"len":1385,"fp":"557fcbaab0379c9ac9dd438c10387c2c94c29f8017275f23a1e4b26c18a49284","bitfi":false,"amazon":false}]}],"aliveList":[]}

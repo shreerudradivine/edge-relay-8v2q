@@ -1,0 +1,1 @@
+{"id":"an1A-0342068","n":8,"first":"43.206.127.76","last":"43.206.127.83","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172836716,"certList":[{"ip":"43.206.127.81","ok":true,"ms":273,"nbytes":1127,"hs":"2,11","alert":null,"certs":[{"len":699,"fp":"69bd3a5cd646b7ec441b8fe919efe121ac106c6304e00f906140c94a5bef92e8","bitfi":true,"amazon":false}]}],"aliveList":[]}

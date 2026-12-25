@@ -1,0 +1,1 @@
+{"id":"an1A-0535810","n":8,"first":"57.180.44.106","last":"57.180.44.113","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172947561,"certList":[{"ip":"57.180.44.108","ok":true,"ms":212,"nbytes":1145,"hs":"2,11","alert":null,"certs":[{"len":813,"fp":"508663af02d81c201b71069a683438afd56d8281591c3ec0310b6b6a03816cba","bitfi":true,"amazon":false}]}],"aliveList":[]}

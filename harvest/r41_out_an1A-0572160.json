@@ -1,0 +1,1 @@
+{"id":"an1A-0572160","n":8,"first":"176.34.0.209","last":"176.34.0.216","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798173400153,"certList":[{"ip":"176.34.0.213","ok":true,"ms":270,"nbytes":1516,"hs":"2,11","alert":null,"certs":[{"len":996,"fp":"c79fde80d4335189c909d88ccbd659dbad43d492a5a18f9cf6d002a53930f09e","bitfi":false,"amazon":false}]}],"aliveList":[]}

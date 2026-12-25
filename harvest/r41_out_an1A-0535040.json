@@ -1,0 +1,1 @@
+{"id":"an1A-0535040","n":8,"first":"57.180.20.90","last":"57.180.20.97","responded":0,"to":6,"err":2,"elapsed":1200,"ts":1798172932976,"certList":[],"aliveList":[{"ip":"57.180.20.93","ms":102,"err":"Stream was cancelled."},{"ip":"57.180.20.96","ms":203,"err":"Stream was cancelled."}]}

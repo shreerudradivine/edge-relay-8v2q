@@ -1,0 +1,1 @@
+{"id":"an1A-0077056","n":8,"first":"13.158.153.172","last":"13.158.153.179","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798173069899,"certList":[{"ip":"13.158.153.172","ok":true,"ms":216,"nbytes":1551,"hs":"2,11","alert":null,"certs":[{"len":1027,"fp":"a2145d6d3d606f48893d937225a8d0e145b374c7c72086aa7a979ef6bf22bb9b","bitfi":false,"amazon":false}]}],"aliveList":[]}

@@ -1,0 +1,1 @@
+{"id":"an1A-0433841","n":8,"first":"52.199.111.242","last":"52.199.111.249","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172802455,"certList":[{"ip":"52.199.111.243","ok":true,"ms":234,"nbytes":1459,"hs":"2,11","alert":null,"certs":[{"len":999,"fp":"47706ba02a318f4d321f338b81a1db0c358fd6cd076f7f84aa0a1fd55b26c445","bitfi":true,"amazon":false}]}],"aliveList":[]}

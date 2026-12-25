@@ -1,0 +1,1 @@
+{"id":"an1A-0200848","n":8,"first":"18.176.84.108","last":"18.176.84.115","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172823125,"certList":[{"ip":"18.176.84.110","ok":true,"ms":206,"nbytes":1460,"hs":"2,11","alert":null,"certs":[{"len":1000,"fp":"52b6b421c9fe6f5f63b48f7a6b7c54b39c013f3ac96a840fcda37b7a2ab8d40a","bitfi":true,"amazon":false}]}],"aliveList":[]}

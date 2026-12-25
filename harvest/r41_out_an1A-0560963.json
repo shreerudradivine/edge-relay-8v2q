@@ -1,0 +1,1 @@
+{"id":"an1A-0560963","n":8,"first":"57.183.62.114","last":"57.183.62.121","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172996010,"certList":[{"ip":"57.183.62.114","ok":true,"ms":216,"nbytes":1459,"hs":"2,11","alert":null,"certs":[{"len":999,"fp":"68c06c97936d44886a5919f0b26f9ef41f2677b60bcd4ba270c6ba373116e083","bitfi":true,"amazon":false}]}],"aliveList":[]}

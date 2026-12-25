@@ -1,0 +1,1 @@
+{"id":"an1A-0250793","n":8,"first":"18.182.106.116","last":"18.182.106.123","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172883096,"certList":[{"ip":"18.182.106.121","ok":true,"ms":222,"nbytes":1460,"hs":"2,11","alert":null,"certs":[{"len":1000,"fp":"1309d08dc01161daa6ecc2961e623822deb3d81e3c53fa62151e87710769e3cd","bitfi":true,"amazon":false}]}],"aliveList":[]}

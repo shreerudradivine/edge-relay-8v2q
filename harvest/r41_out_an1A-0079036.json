@@ -1,0 +1,1 @@
+{"id":"an1A-0079036","n":8,"first":"13.158.215.140","last":"13.158.215.147","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172854017,"certList":[{"ip":"13.158.215.143","ok":true,"ms":223,"nbytes":1460,"hs":"2,11","alert":null,"certs":[{"len":1000,"fp":"36af7788ce3f05fe0d41288f057721db8813f6608664122adb6ad3b9412c8cbe","bitfi":true,"amazon":false}]}],"aliveList":[]}

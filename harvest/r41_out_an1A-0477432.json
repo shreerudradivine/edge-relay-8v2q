@@ -1,0 +1,1 @@
+{"id":"an1A-0477432","n":8,"first":"54.168.17.42","last":"54.168.17.49","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172829737,"certList":[{"ip":"54.168.17.45","ok":true,"ms":215,"nbytes":1459,"hs":"2,11","alert":null,"certs":[{"len":999,"fp":"18a999d6f58abfc24bb6812b6cad88d78f3ced77e243d979025608a2f59f8902","bitfi":true,"amazon":false}]}],"aliveList":[]}

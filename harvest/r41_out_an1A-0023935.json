@@ -1,0 +1,1 @@
+{"id":"an1A-0023935","n":8,"first":"3.114.159.228","last":"3.114.159.235","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172804455,"certList":[{"ip":"3.114.159.232","ok":true,"ms":233,"nbytes":1380,"hs":"2,11","alert":null,"certs":[{"len":1000,"fp":"d57137c53353ef81d447c9356adc0b2bf5061a8087d9b4bc9380f2161d3fe280","bitfi":true,"amazon":false}]}],"aliveList":[]}

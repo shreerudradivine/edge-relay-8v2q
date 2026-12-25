@@ -1,0 +1,1 @@
+{"id":"an1A-0403200","n":8,"first":"52.195.184.106","last":"52.195.184.113","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798173142723,"certList":[{"ip":"52.195.184.109","ok":true,"ms":226,"nbytes":2014,"hs":"2,11","alert":null,"certs":[{"len":1294,"fp":"ec78b3cc6c10e281cea49aa981ff9c17e83ce43a4a45eb44aa34f61b9089238b","bitfi":false,"amazon":false}]}],"aliveList":[]}

@@ -1,0 +1,1 @@
+{"id":"an1A-0404224","n":8,"first":"52.195.216.106","last":"52.195.216.113","responded":1,"to":6,"err":1,"elapsed":1200,"ts":1798172906737,"certList":[{"ip":"52.195.216.112","ok":true,"ms":321,"nbytes":0,"hs":"","alert":null,"certs":[]}],"aliveList":[{"ip":"52.195.216.106","ms":91,"err":"Stream was cancelled."},{"ip":"52.195.216.112","ms":321,"nbytes":0,"hs":"","alert":null}]}

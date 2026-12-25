@@ -1,0 +1,1 @@
+{"id":"an1A-0240144","n":8,"first":"18.181.32.44","last":"18.181.32.51","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172976603,"certList":[{"ip":"18.181.32.45","ok":true,"ms":215,"nbytes":1460,"hs":"2,11","alert":null,"certs":[{"len":1000,"fp":"07d2cc4e3ae8b9e7e67b31d1b961a0576e937ff4de99f3554adbeafec9e50bf1","bitfi":true,"amazon":false}]}],"aliveList":[]}

@@ -1,0 +1,1 @@
+{"id":"an1A-0524761","n":8,"first":"54.249.211.34","last":"54.249.211.41","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172962669,"certList":[{"ip":"54.249.211.36","ok":true,"ms":218,"nbytes":1460,"hs":"2,11","alert":null,"certs":[{"len":1000,"fp":"456b67cd8257b937c1f6e688fce773e43088124721cad1099064ab0c832e4f94","bitfi":true,"amazon":false}]}],"aliveList":[]}

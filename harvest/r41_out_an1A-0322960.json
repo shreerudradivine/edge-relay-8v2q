@@ -1,0 +1,1 @@
+{"id":"an1A-0322960","n":8,"first":"35.78.44.108","last":"35.78.44.115","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172786003,"certList":[{"ip":"35.78.44.111","ok":true,"ms":227,"nbytes":1460,"hs":"2,11","alert":null,"certs":[{"len":1000,"fp":"47a8b79745943a35b808644f7cb28d92cbc5c02ddbccd19e19f14d7281f8f1f6","bitfi":true,"amazon":false}]}],"aliveList":[]}

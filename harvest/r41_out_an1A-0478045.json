@@ -1,0 +1,1 @@
+{"id":"an1A-0478045","n":8,"first":"54.168.36.82","last":"54.168.36.89","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172857523,"certList":[{"ip":"54.168.36.83","ok":true,"ms":227,"nbytes":1460,"hs":"2,11","alert":null,"certs":[{"len":1000,"fp":"922358b329441245af1c81708e99168d2e09aa7ad7bfc562b5525b32e3696cf9","bitfi":true,"amazon":false}]}],"aliveList":[]}

@@ -1,0 +1,1 @@
+{"id":"an1A-0544071","n":8,"first":"57.181.46.146","last":"57.181.46.153","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172903857,"certList":[{"ip":"57.181.46.148","ok":true,"ms":223,"nbytes":1460,"hs":"2,11","alert":null,"certs":[{"len":1000,"fp":"0d221740492ff8283c6e891bdc218f2c0f71a730abc482a9928b46e59f5f0aef","bitfi":true,"amazon":false}]}],"aliveList":[]}

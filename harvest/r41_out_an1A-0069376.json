@@ -1,0 +1,1 @@
+{"id":"an1A-0069376","n":8,"first":"13.115.169.172","last":"13.115.169.179","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798173204833,"certList":[{"ip":"13.115.169.172","ok":true,"ms":204,"nbytes":684,"hs":"2,11","alert":null,"certs":[{"len":405,"fp":"277303b953b07369a5f3e6f78960fe20906fefccd19160b86a0fd12f902d2024","bitfi":false,"amazon":false}]}],"aliveList":[]}

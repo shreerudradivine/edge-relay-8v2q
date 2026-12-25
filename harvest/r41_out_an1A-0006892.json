@@ -1,0 +1,1 @@
+{"id":"an1A-0006892","n":8,"first":"3.112.139.76","last":"3.112.139.83","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172947334,"certList":[{"ip":"3.112.139.78","ok":true,"ms":222,"nbytes":1380,"hs":"2,11","alert":null,"certs":[{"len":1000,"fp":"42bb0d392178f2c4dd2ebf6573d0a8a76b3da3a5d1b5fad110096d352c99903d","bitfi":true,"amazon":false}]}],"aliveList":[]}

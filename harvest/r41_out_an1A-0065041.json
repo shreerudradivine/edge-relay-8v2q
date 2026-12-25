@@ -1,0 +1,1 @@
+{"id":"an1A-0065041","n":8,"first":"13.115.34.52","last":"13.115.34.59","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172926037,"certList":[{"ip":"13.115.34.56","ok":true,"ms":214,"nbytes":1459,"hs":"2,11","alert":null,"certs":[{"len":999,"fp":"235fa0cde8996dea6a615243b181bfc7f739b12fa96599bc427820281167448a","bitfi":true,"amazon":false}]}],"aliveList":[]}

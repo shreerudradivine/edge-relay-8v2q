@@ -1,0 +1,1 @@
+{"id":"an1A-0374889","n":8,"first":"52.192.67.178","last":"52.192.67.185","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172948788,"certList":[{"ip":"52.192.67.179","ok":true,"ms":270,"nbytes":1380,"hs":"2,11","alert":null,"certs":[{"len":1000,"fp":"131f15b5e492236e5e92733a7a8feff716ca0603f11b42049cd19dfdae1d283b","bitfi":true,"amazon":false}]}],"aliveList":[]}

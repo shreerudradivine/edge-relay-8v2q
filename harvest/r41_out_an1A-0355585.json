@@ -1,0 +1,1 @@
+{"id":"an1A-0355585","n":8,"first":"52.68.4.180","last":"52.68.4.187","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172897190,"certList":[{"ip":"52.68.4.185","ok":true,"ms":226,"nbytes":1460,"hs":"2,11","alert":null,"certs":[{"len":1000,"fp":"210129cd4f94001232f5206d620a62a17f8b3681bb89a3bbc78265220c3b1f27","bitfi":true,"amazon":false}]}],"aliveList":[]}

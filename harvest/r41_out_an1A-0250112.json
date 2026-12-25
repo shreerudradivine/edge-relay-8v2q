@@ -1,0 +1,1 @@
+{"id":"an1A-0250112","n":8,"first":"18.182.85.44","last":"18.182.85.51","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798173122226,"certList":[{"ip":"18.182.85.49","ok":true,"ms":302,"nbytes":1551,"hs":"2,11","alert":null,"certs":[{"len":1027,"fp":"1ed69f61aeef6908613d777fd76e95065573025beb99fbd685c344348a60b1ce","bitfi":false,"amazon":false}]}],"aliveList":[]}

@@ -1,0 +1,1 @@
+{"id":"an1A-0496852","n":8,"first":"54.199.112.10","last":"54.199.112.17","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172921095,"certList":[{"ip":"54.199.112.12","ok":true,"ms":240,"nbytes":1460,"hs":"2,11","alert":null,"certs":[{"len":1000,"fp":"9afd3a1bf208c559d767e3c467f5fd0fdfc8291eff7765ae88e414a89b6f573d","bitfi":true,"amazon":false}]}],"aliveList":[]}

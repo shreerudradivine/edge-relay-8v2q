@@ -1,0 +1,1 @@
+{"id":"an1A-0306944","n":8,"first":"35.76.55.236","last":"35.76.55.243","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172787403,"certList":[{"ip":"35.76.55.239","ok":true,"ms":294,"nbytes":1460,"hs":"2,11","alert":null,"certs":[{"len":1000,"fp":"0ebb317abdd642e6ec6209a36eb5611146692d801432864eb3fcde359da65cce","bitfi":true,"amazon":false}]}],"aliveList":[]}

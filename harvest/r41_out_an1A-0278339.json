@@ -1,0 +1,1 @@
+{"id":"an1A-0278339","n":8,"first":"35.72.186.4","last":"35.72.186.11","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172920434,"certList":[{"ip":"35.72.186.9","ok":true,"ms":204,"nbytes":1460,"hs":"2,11","alert":null,"certs":[{"len":1000,"fp":"c76df2fd52cf530cddadf604e38a71c96163cf535aae1e74808e6ed9b38dfc01","bitfi":true,"amazon":false}]}],"aliveList":[]}

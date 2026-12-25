@@ -1,0 +1,1 @@
+{"id":"an1A-0023853","n":8,"first":"3.114.157.84","last":"3.114.157.91","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172804605,"certList":[{"ip":"3.114.157.86","ok":true,"ms":218,"nbytes":1460,"hs":"2,11","alert":null,"certs":[{"len":1000,"fp":"b4bde417576aa599d7bf5e96cf73906abc9090d9590aa3cbe28dcfade11c0b67","bitfi":true,"amazon":false}]}],"aliveList":[]}

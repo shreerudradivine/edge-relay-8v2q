@@ -1,0 +1,1 @@
+{"id":"an1A-0221618","n":8,"first":"18.178.221.60","last":"18.178.221.67","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172906260,"certList":[{"ip":"18.178.221.63","ok":true,"ms":214,"nbytes":1460,"hs":"2,11","alert":null,"certs":[{"len":1000,"fp":"510955685164ecb7e1a3e3c25864d36e1bc11f3cab481179d3ce1f63de863d5b","bitfi":true,"amazon":false}]}],"aliveList":[]}

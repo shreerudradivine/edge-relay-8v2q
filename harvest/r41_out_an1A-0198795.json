@@ -1,0 +1,1 @@
+{"id":"an1A-0198795","n":8,"first":"18.176.20.68","last":"18.176.20.75","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172903842,"certList":[{"ip":"18.176.20.71","ok":true,"ms":206,"nbytes":1460,"hs":"2,11","alert":null,"certs":[{"len":1000,"fp":"b8cae74823a78699c8ebe156d6001115d33c17a7d04de5804adae3f75ba3b8e8","bitfi":true,"amazon":false}]}],"aliveList":[]}

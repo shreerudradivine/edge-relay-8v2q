@@ -1,0 +1,1 @@
+{"id":"an1A-0466387","n":8,"first":"54.95.184.2","last":"54.95.184.9","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172827815,"certList":[{"ip":"54.95.184.6","ok":true,"ms":212,"nbytes":1460,"hs":"2,11","alert":null,"certs":[{"len":1000,"fp":"169e0040d69b01f51ec5eaf33de57351f343e2c5b61c79ba7559287d554b000e","bitfi":true,"amazon":false}]}],"aliveList":[]}

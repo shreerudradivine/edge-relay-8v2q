@@ -1,0 +1,1 @@
+{"id":"an1A-0470387","n":8,"first":"54.150.53.2","last":"54.150.53.9","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172827514,"certList":[{"ip":"54.150.53.4","ok":true,"ms":230,"nbytes":1166,"hs":"2,11","alert":null,"certs":[{"len":922,"fp":"e290eaed1a2ed71542fcde9ab88cd198f6227566b48767aff70bfce32eb09862","bitfi":true,"amazon":false}]}],"aliveList":[]}

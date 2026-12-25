@@ -1,0 +1,1 @@
+{"id":"an1A-0503293","n":8,"first":"54.238.57.82","last":"54.238.57.89","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798172962826,"certList":[{"ip":"54.238.57.84","ok":true,"ms":234,"nbytes":1460,"hs":"2,11","alert":null,"certs":[{"len":1000,"fp":"f7738ffb48f4c81e9f631aa0402d7f332032da0134ccb34cc2579d1ac5a07238","bitfi":true,"amazon":false}]}],"aliveList":[]}
