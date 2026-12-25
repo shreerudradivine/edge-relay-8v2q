@@ -101,10 +101,15 @@ def main():
         j, (path, data, hdrs) = item
         ok = False
         try:
-            r = conns[slot].getresponse(); r.read()
+            r = conns[slot].getresponse(); bb = r.read()
             if r.status == 200: ok = True
-        except Exception:
-            pass
+            elif not getattr(flush, 'seen0', False):
+                flush.seen0 = True
+                print("FIRSTERR0 status=%s body=%s" % (r.status, bb[:300]), flush=True)
+        except Exception as e0:
+            if not getattr(flush, 'seenx', False):
+                flush.seenx = True
+                print("FIRSTEXC %r" % (e0,), flush=True)
         if not ok:
             try: conns[slot].close()
             except Exception: pass
@@ -115,6 +120,9 @@ def main():
                     c.request("POST", path, body=data, headers=hdrs)
                     r = c.getresponse(); r.read()
                     if r.status == 200: conns[slot] = c; ok = True; break
+                    if attempt == 0 and not getattr(flush, 'seen', False):
+                        flush.seen = True
+                        print("FIRSTERR status=%s body=%s" % (r.status, r.read()[:300]), flush=True)
                     c.close()
                     if r.status in (400, 401, 403): break
                 except Exception:
