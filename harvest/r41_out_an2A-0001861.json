@@ -1,0 +1,1 @@
+{"id":"an2A-0001861","n":8,"first":"3.34.41.10","last":"3.34.41.17","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798174246355,"certList":[{"ip":"3.34.41.15","ok":true,"ms":280,"nbytes":1272,"hs":"2,11","alert":null,"certs":[{"len":844,"fp":"0bd88768149d70fe85b4d5fd01af4865d2e3da6234549af836d54c20b7126883","bitfi":true,"amazon":false}]}],"aliveList":[]}

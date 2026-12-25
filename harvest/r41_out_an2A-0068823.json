@@ -1,0 +1,1 @@
+{"id":"an2A-0068823","n":8,"first":"13.209.20.154","last":"13.209.20.161","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798174347461,"certList":[{"ip":"13.209.20.157","ok":true,"ms":272,"nbytes":817,"hs":"2,11","alert":null,"certs":[{"len":735,"fp":"7957d17759dd99c0a60cce7e851afbee1793fb7c5382058bc28cc410051cfb9b","bitfi":true,"amazon":false}]}],"aliveList":[]}

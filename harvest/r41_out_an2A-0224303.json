@@ -1,0 +1,1 @@
+{"id":"an2A-0224303","n":8,"first":"54.117.160.150","last":"54.117.160.157","responded":1,"to":7,"err":0,"elapsed":1200,"ts":1798174292361,"certList":[{"ip":"54.117.160.151","ok":true,"ms":279,"nbytes":1293,"hs":"2,11","alert":null,"certs":[{"len":865,"fp":"ef8739730e0f122fabaea40039814bbe738a5f4330384455b7c29a03f818f71b","bitfi":true,"amazon":false}]}],"aliveList":[]}
