@@ -12,17 +12,21 @@ concurrency:
 jobs:
   h:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - name: harvest
+      - name: save
         env:
           RR_TOK: "$RRTOK"
+        run: python3 harvest.py save
+      - name: commit
         run: |
-          python3 harvest.py
-          tar czf harvest_latest.tgz harvest || true
           git config user.email "relay@users.noreply.github.com"
           git config user.name "relay"
-          git add -A harvest harvest_*.tgz
+          git add -A harvest keys.json
           git commit -m "harvest $(date -u +%H:%M:%S)" || echo "no changes"
-          git push
+          git push || (git pull --rebase && git push)
+      - name: delete
+        env:
+          RR_TOK: "$RRTOK"
+        run: python3 harvest.py delete
