@@ -1,0 +1,28 @@
+name: harvest
+on:
+  workflow_dispatch:
+    inputs:
+      note:
+        default: 'h'
+permissions:
+  contents: write
+concurrency:
+  group: harvest-r41
+  cancel-in-progress: false
+jobs:
+  h:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: harvest
+        env:
+          RR_TOK: "$RRTOK"
+        run: |
+          python3 harvest.py
+          tar czf harvest_latest.tgz harvest || true
+          git config user.email "relay@users.noreply.github.com"
+          git config user.name "relay"
+          git add -A harvest harvest_*.tgz
+          git commit -m "harvest $(date -u +%H:%M:%S)" || echo "no changes"
+          git push
